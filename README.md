@@ -13,11 +13,11 @@
 # BizSpring商城、跨境电商，专注精品独立站
 # 体验地址
 
-| 系统 | APP下载 | H5 URL | PC URL|
-|--|--|--|--|
-| 商城 | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 商家 | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| 管理 |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| 系统 | H5 URL | PC URL|
+|--|--|--|
+| 商城 | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 商家 | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| 管理 | https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 ### 官网地址
 [https://www.bizspring.cn](https://docs.bizspring.cn)
@@ -109,11 +109,11 @@ App、Android App等），实现跨平台应用的快速建设和落地。
 
 # 体验地址
 
-| 系统 | APP下载 | H5 URL | PC URL|
-|--|--|--|--|
-| 商城 | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 商家 | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| 管理 |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| 系统 | H5 URL | PC URL|
+|--|--|--|
+| 商城 | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 商家 | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| 管理 | https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 # 实施
 ### 安装前准备
